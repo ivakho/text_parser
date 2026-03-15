@@ -1,0 +1,5 @@
+milk 2
+bread
+eggs 12 price 3
+chocolate 5
+apples price 4
