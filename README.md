@@ -71,6 +71,8 @@ apples price 4
 OPENAI_API_KEY=gsk_...
 ```
 
+Для удобства, создан файл .env.example. Удалите ".example" и вставьте ключ туда.
+
 3. Установите зависимости
 
 ```bash
